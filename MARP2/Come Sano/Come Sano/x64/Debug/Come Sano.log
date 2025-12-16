@@ -1,0 +1,3 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Come Sano\Come Sano\FileName.cpp(94,42): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  Come Sano.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Come Sano\x64\Debug\Come Sano.exe

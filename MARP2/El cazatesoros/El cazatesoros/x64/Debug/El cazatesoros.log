@@ -1,0 +1,15 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\El cazatesoros\El cazatesoros\FileName.cpp(15,23): warning C4244: 'return': conversión de '_Ty' a 'int'; posible pérdida de datos
+          with
+          [
+              _Ty=double
+          ]
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\El cazatesoros\El cazatesoros\FileName.cpp(24,19): warning C4244: 'return': conversión de '_Ty' a 'int'; posible pérdida de datos
+          with
+          [
+              _Ty=double
+          ]
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\El cazatesoros\El cazatesoros\FileName.cpp(28,27): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\El cazatesoros\El cazatesoros\FileName.cpp(54,49): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\El cazatesoros\El cazatesoros\FileName.cpp(64,14): warning C4244: 'inicializando': conversión de 'double' a 'int'; posible pérdida de datos
+  El cazatesoros.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\El cazatesoros\x64\Debug\El cazatesoros.exe

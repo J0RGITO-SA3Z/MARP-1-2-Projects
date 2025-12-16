@@ -1,0 +1,4 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Compra de mascarillas\Compra de mascarillas\FileName.cpp(115,24): warning C4244: '=': conversión de 'double' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Compra de mascarillas\Compra de mascarillas\FileName.cpp(133,21): warning C4244: '=': conversión de 'double' a 'int'; posible pérdida de datos
+  Compra de mascarillas.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Compra de mascarillas\x64\Debug\Compra de mascarillas.exe

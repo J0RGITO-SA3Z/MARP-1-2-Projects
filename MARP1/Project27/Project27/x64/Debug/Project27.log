@@ -1,0 +1,24 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project27\Project27\PriorityQueue.h(59): warning C4267: 'return': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project27\Project27\PriorityQueue.h(59,1): message : al compilar la función del miembro clase plantilla "int PriorityQueue<Arista<Valor>,std::less<T>>::size(void) const"
+          with
+          [
+              Valor=int,
+              T=Arista<int>
+          ]
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project27\Project27\PriorityQueue.h(62,25): message : Vea la referencia a la creación de una instancia de la función plantilla "int PriorityQueue<Arista<Valor>,std::less<T>>::size(void) const" que se está compilando
+          with
+          [
+              Valor=int,
+              T=Arista<int>
+          ]
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project27\Project27\FileName.cpp(37,1): message : Vea la referencia a la creación de una instancia de clase plantilla "PriorityQueue<Arista<Valor>,std::less<T>>" que se está compilando
+          with
+          [
+              Valor=int,
+              T=Arista<int>
+          ]
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project27\Project27\FileName.cpp(36,1): message : al compilar la función del miembro clase plantilla "ARM_Kruskal<int>::ARM_Kruskal(const GrafoValorado<int> &)"
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project27\Project27\FileName.cpp(122,22): message : Vea la referencia a la creación de una instancia de la función plantilla "ARM_Kruskal<int>::ARM_Kruskal(const GrafoValorado<int> &)" que se está compilando
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project27\Project27\FileName.cpp(122,30): message : Vea la referencia a la creación de una instancia de clase plantilla "ARM_Kruskal<int>" que se está compilando
+  Project27.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project27\x64\Debug\Project27.exe

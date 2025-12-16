@@ -1,0 +1,3 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Maratón de cine de terror\Maratón de cine de terror\FileName.cpp(24,2): warning C4091: 'typedef ': se ha omitido a la izquierda de 'tPelicula' cuando no hay ninguna variable declarada
+  Maratón de cine de terror.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Maratón de cine de terror\x64\Debug\Maratón de cine de terror.exe

@@ -1,0 +1,6 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Los funcionarios del Ministerio\Los funcionarios del Ministerio\FileName.cpp(26,13): warning C4244: 'inicializando': conversión de 'double' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Los funcionarios del Ministerio\Los funcionarios del Ministerio\FileName.cpp(28,15): warning C4244: '=': conversión de 'double' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Los funcionarios del Ministerio\Los funcionarios del Ministerio\FileName.cpp(58,19): warning C4244: '=': conversión de 'double' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Los funcionarios del Ministerio\Los funcionarios del Ministerio\FileName.cpp(98,15): warning C4244: 'inicializando': conversión de 'double' a 'int'; posible pérdida de datos
+  Los funcionarios del Ministerio.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Los funcionarios del Ministerio\x64\Debug\Los funcionarios del Ministerio.exe

@@ -1,0 +1,4 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Carreras de coches\Carreras de coches\FileName.cpp(31,25): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Carreras de coches\Carreras de coches\FileName.cpp(24,9): warning C4101: 'elem': variable local sin referencia
+  Carreras de coches.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Carreras de coches\x64\Debug\Carreras de coches.exe

@@ -1,0 +1,3 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Las vacas pensantes\Las vacas pensantes\FileName.cpp(52,50): warning C4267: 'argumento': conversión de 'size_t' a 'const int'; posible pérdida de datos
+  Las vacas pensantes.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Las vacas pensantes\x64\Debug\Las vacas pensantes.exe

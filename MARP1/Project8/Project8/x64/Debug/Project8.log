@@ -1,0 +1,3 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\PCOM\Project8\Project8\FileName.cpp(12,2): warning C4091: 'typedef ': se ha omitido a la izquierda de 'tRama' cuando no hay ninguna variable declarada
+  Project8.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\PCOM\Project8\x64\Debug\Project8.exe

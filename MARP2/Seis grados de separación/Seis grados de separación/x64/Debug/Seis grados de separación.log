@@ -1,0 +1,9 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Seis grados de separación\Seis grados de separación\Matriz.h(42): warning C4267: 'return': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Seis grados de separación\Seis grados de separación\Matriz.h(42,1): message : al compilar la función del miembro clase plantilla "int Matriz<EntInf>::numcols(void) const"
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Seis grados de separación\Seis grados de separación\FileName.cpp(70,9): message : Vea la referencia a la creación de una instancia de la función plantilla "int Matriz<EntInf>::numcols(void) const" que se está compilando
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Seis grados de separación\Seis grados de separación\FileName.cpp(14,14): message : Vea la referencia a la creación de una instancia de clase plantilla "Matriz<EntInf>" que se está compilando
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Seis grados de separación\Seis grados de separación\Matriz.h(41): warning C4267: 'return': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Seis grados de separación\Seis grados de separación\Matriz.h(41,1): message : al compilar la función del miembro clase plantilla "int Matriz<EntInf>::numfils(void) const"
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Seis grados de separación\Seis grados de separación\FileName.cpp(14,11): message : Vea la referencia a la creación de una instancia de la función plantilla "int Matriz<EntInf>::numfils(void) const" que se está compilando
+  Seis grados de separación.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Seis grados de separación\x64\Debug\Seis grados de separación.exe

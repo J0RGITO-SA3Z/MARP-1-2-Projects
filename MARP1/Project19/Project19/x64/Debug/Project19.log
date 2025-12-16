@@ -1,0 +1,9 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project19\Project19\FileName.cpp(30,43): warning C4244: 'argumento': conversión de 'double' a 'const _Ty'; posible pérdida de datos
+          with
+          [
+              _Ty=int
+          ]
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project19\Project19\FileName.cpp(44): warning C4715: 'Calculo::calculator': no todas las rutas de acceso de control devuelven un valor
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project19\Project19\FileName.cpp(26): warning C4715: 'Calculo::adyacente': no todas las rutas de acceso de control devuelven un valor
+  Project19.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP1\Project19\x64\Debug\Project19.exe

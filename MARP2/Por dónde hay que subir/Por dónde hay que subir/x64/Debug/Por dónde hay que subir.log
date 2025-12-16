@@ -1,0 +1,11 @@
+﻿  FileName.cpp
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\Por dónde hay que subir\FileName.cpp(79,9): warning C4101: 'elem': variable local sin referencia
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\Por dónde hay que subir\FileName.cpp(80,9): warning C4101: 'valor': variable local sin referencia
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\Por dónde hay que subir\Matriz.h(42): warning C4267: 'return': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\Por dónde hay que subir\Matriz.h(42,1): message : al compilar la función del miembro clase plantilla "int Matriz<int>::numcols(void) const"
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\Por dónde hay que subir\FileName.cpp(19,5): message : Vea la referencia a la creación de una instancia de la función plantilla "int Matriz<int>::numcols(void) const" que se está compilando
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\Por dónde hay que subir\FileName.cpp(19): message : Vea la referencia a la creación de una instancia de clase plantilla "Matriz<int>" que se está compilando
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\Por dónde hay que subir\Matriz.h(41): warning C4267: 'return': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\Por dónde hay que subir\Matriz.h(41,1): message : al compilar la función del miembro clase plantilla "int Matriz<int>::numfils(void) const"
+C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\Por dónde hay que subir\FileName.cpp(51,17): message : Vea la referencia a la creación de una instancia de la función plantilla "int Matriz<int>::numfils(void) const" que se está compilando
+  Por dónde hay que subir.vcxproj -> C:\Users\JORGE\OneDrive\Escritorio\JORGE SÁEZ\UCM\3ºA\MARP2\Por dónde hay que subir\x64\Debug\Por dónde hay que subir.exe
